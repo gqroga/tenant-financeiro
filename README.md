@@ -127,4 +127,11 @@ A funcionalidade multi-tenant foi implementada utilizando o conceito de **separa
 - No `TransactionController`, todas as consultas são filtradas por `where('user_id', Auth::id())`.
     
 - A demonstração no vídeo prova essa funcionalidade ao fazer login com dois usuários diferentes e mostrar que suas listas de transações são isoladas.
+    
+## 6. Demonstração em Vídeo
+
+A demonstração do projeto está disponível em:
+
+- [[Link do seu vídeo no YouTube ou outra plataforma](https://drive.google.com/drive/folders/1zNBN-V7hEglt1R8dv1mUXPXC2aWm1-Lg?usp=sharing)]
+
 
